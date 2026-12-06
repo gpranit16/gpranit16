@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./profile-banner.png" width="100%" alt="Pranit Kumar — AI Engineer and Full-Stack Developer">
+<img src="./assets/profile-banner-animated.svg" width="100%" alt="Pranit Kumar — AI Engineer and Full-Stack Developer">
 
-<br><br>
+<br>
 
 <a href="https://linkedin.com/in/pranit-kumar-378342357"><img src="./assets/linkedin.svg" height="65" alt="Connect on LinkedIn"></a>
 <a href="https://github.com/gpranit16"><img src="./assets/github.svg" height="65" alt="Explore my GitHub"></a>
 <a href="mailto:guptapranit34@gmail.com"><img src="./assets/email.svg" height="65" alt="Send me an email"></a>
 
-<br><br>
+<br>
 
 **Computer Science Engineering · BMSIT&M · Bengaluru, India**
 
@@ -109,19 +109,19 @@ Python · React · FastAPI · XGBoost · Scikit-Learn · TreeSHAP · NVIDIA Nemo
 
 <img src="./assets/skills-languages.svg" width="760" alt="C, C++, Python, JavaScript and TypeScript">
 
-<br><br>
+<br>
 
 **FRONTEND · BACKEND · REAL-TIME**
 
 <img src="./assets/skills-web.svg" width="760" alt="React, FastAPI, Node.js, Express, Socket.io and WebRTC">
 
-<br><br>
+<br>
 
 **AI · RETRIEVAL · MACHINE LEARNING**
 
 <img src="./assets/skills-ai.svg" width="760" alt="LangChain, LangGraph, OpenAI SDK, pgvector, XGBoost and Scikit-Learn">
 
-<br><br>
+<br>
 
 **DATABASES · TOOLS · DELIVERY**
 
@@ -149,7 +149,7 @@ Worked on full-stack feature implementation, debugging and deployment.
 
 <a href="https://drive.google.com/file/d/193ISjwIzy7bkkUmtbc-QTjghxW0ASUvi/view?usp=sharing"><strong>View certificate →</strong></a>
 
-<br><br>
+<br>
 
 ## Learning & milestones
 
@@ -177,7 +177,7 @@ Bengaluru, India · **CGPA: 8.72**
 <img src="./assets/activity.svg" width="820" alt="Pranit's contribution doodle">
 </a>
 
-<br><br>
+<br>
 
 <a href="https://github.com/gpranit16">
 <img src="./assets/stats.svg" width="48%" alt="Pranit's GitHub statistics">
@@ -186,13 +186,13 @@ Bengaluru, India · **CGPA: 8.72**
 <img src="./assets/streak.svg" width="48%" alt="Pranit's contribution streak">
 </a>
 
-<br><br>
+<br>
 
 <a href="https://github.com/gpranit16">
-<img src="./assets/graph.svg" width="820" alt="Pranit's activity graph over the last 47 days">
+<img src="./assets/graph.svg" width="820" alt="Pranit's activity graph over the last 60 days">
 </a>
 
-<br><br>
+<br>
 
 <a href="https://github.com/gpranit16">
 <img src="./assets/milestones.svg" width="850" alt="Milestones based on Pranit's GitHub activity">
@@ -214,7 +214,7 @@ Interested in **AI engineering, full-stack products or a project we can build to
 <a href="https://github.com/gpranit16"><img src="./assets/github.svg" height="75" alt="Find gpranit16 on GitHub"></a>
 <a href="mailto:guptapranit34@gmail.com"><img src="./assets/email.svg" height="75" alt="Email guptapranit34@gmail.com"></a>
 
-<br><br>
+<br>
 
 **BUILD · SHIP · IMPROVE · REPEAT.**
 
