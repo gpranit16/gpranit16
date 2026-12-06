@@ -1,304 +1,224 @@
 <div align="center">
 
-<img src="./profile-hero.svg" width="100%" alt="Pranit Kumar — AI Engineer × Full-Stack Developer">
+<img src="./profile-banner.png" width="100%" alt="Pranit Kumar — AI Engineer and Full-Stack Developer">
 
 <br><br>
 
-<a href="https://github.com/gpranit16">
-<img src="https://img.shields.io/badge/GITHUB-GPRANIT16-141310?style=for-the-badge&logo=github&logoColor=F5EFE0" alt="GitHub">
-</a>
-<a href="https://linkedin.com/in/pranit-kumar-378342357">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-141310?style=for-the-badge&logo=linkedin&logoColor=F5EFE0" alt="LinkedIn">
-</a>
-<a href="mailto:guptapranit34@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-141310?style=for-the-badge&logo=gmail&logoColor=F5EFE0" alt="Email">
-</a>
+<a href="https://linkedin.com/in/pranit-kumar-378342357"><img src="./assets/linkedin.svg" height="65" alt="Connect on LinkedIn"></a>
+<a href="https://github.com/gpranit16"><img src="./assets/github.svg" height="65" alt="Explore my GitHub"></a>
+<a href="mailto:guptapranit34@gmail.com"><img src="./assets/email.svg" height="65" alt="Send me an email"></a>
 
 <br><br>
 
-<sub>COMPUTER SCIENCE ENGINEERING · BMSIT&M · BENGALURU, INDIA</sub>
+**Computer Science Engineering · BMSIT&M · Bengaluru, India**
+
+*Building AI systems, full-stack applications and useful little experiments.*
 
 </div>
-
----
-
-## 01 / PROFILE
-
-<table>
-<tr>
-
-<td width="58%" valign="top">
-
-### AI ENGINEER × FULL-STACK DEVELOPER
-
-I'm a **Computer Science Engineering student at BMS Institute of Technology and Management**, focused on **AI engineering and full-stack development**.
-
-I build systems around **LLMs, agentic workflows, RAG/CRAG, retrieval, machine learning, backend engineering, and real-time applications**.
-
-I enjoy taking ideas from the **AI layer → backend → product** and turning them into usable software.
 
 <br>
 
-`AI SYSTEMS` · `SOFTWARE ENGINEERING` · `REAL-WORLD PRODUCTS`
+## A little about me
 
-</td>
+I'm **Pranit**, a Computer Science Engineering student at **BMS Institute of Technology and Management**.
 
-<td width="42%" valign="top">
+I enjoy building the whole product—from **LLMs, agents and retrieval pipelines** to the **backend, interface and real-time experience**.
 
-### BUILD SIGNAL
+My work focuses on **agentic AI, RAG / CRAG, machine learning and full-stack development**. Alongside projects, I practise **DSA in C++** and keep improving my problem-solving skills.
 
-**01 · CURRENT ROLE**  
-AI Engineer  
-Full-Stack Developer
 
-**02 · CORE FOCUS**  
-Agentic AI  
-RAG / CRAG  
-LLM Applications  
-Machine Learning
 
-**03 · SELECTED BUILDS**  
-TARK AI  
-SYNCORA  
-CHURN REAPER
+<br>
 
-</td>
-
-</tr>
-</table>
-
----
-
-## 02 / WHAT I BUILD
-
-<table>
-<tr>
-
-<td width="25%" valign="top">
-
-### AGENTIC AI
-
-LLM Applications  
-Agentic Workflows  
-Tool Calling  
-Memory Systems  
-AI Automation
-
-</td>
-
-<td width="25%" valign="top">
-
-### RETRIEVAL
-
-RAG / CRAG  
-Hybrid Retrieval  
-Embeddings  
-Vector Search  
-Reranking
-
-</td>
-
-<td width="25%" valign="top">
-
-### FULL-STACK
-
-React  
-Python  
-FastAPI  
-Node.js  
-REST APIs  
-Real-Time Systems
-
-</td>
-
-<td width="25%" valign="top">
-
-### MACHINE LEARNING
-
-Prediction  
-Feature Engineering  
-Explainability  
-Risk Analysis  
-Decision Systems
-
-</td>
-
-</tr>
-</table>
-
----
-
-## 03 / FEATURED WORK
-
-### TARK AI
-**Agentic AI Workspace & Personal OS**
-
-A full-stack AI workspace combining **conversational AI, web search, Deep Research, coding, document understanding, memory, productivity, and real-world tool actions**.
-
-`React` `Python` `FastAPI` `PostgreSQL` `pgvector` `LangGraph` `MCP` `Docker`
-
-**01 — AI SYSTEMS**  
-Multi-model LLM routing, RAG/CRAG, hybrid retrieval, embeddings, reranking, persistent memory and grounded generation.
-
-**02 — AGENT WORKFLOWS**  
-Research, coding, tool calling, project context and real-time streaming.
-
-**03 — REAL-WORLD ACTIONS**  
-Google Calendar, Tasks, Reminders, Goals and GitHub MCP workflows.
-
-[VIEW TARK AI →](https://github.com/gpranit16/tark-ai)
-
----
-
-### SYNCORA
-**AI-Powered Team Collaboration & Productivity Platform**
-
-A full-stack collaboration platform combining **real-time messaging, direct communication, meetings, task management, WebRTC calling, and AI-powered meeting intelligence**.
-
-`React` `TypeScript` `Node.js` `Express` `MySQL` `Socket.io` `WebRTC` `NVIDIA Nemotron`
-
-**01 — COLLABORATION**  
-Channels, direct messages, Kanban task management and real-time communication.
-
-**02 — MEETINGS**  
-WebRTC audio/video meetings with real-time signaling.
-
-**03 — AI INTELLIGENCE**  
-Transforms transcripts and chat history into summaries, decisions, blockers and actionable tasks.
-
-[VIEW SYNCORA →](https://github.com/gpranit16/syncora)
-
----
-
-### CHURN REAPER
-**Customer Retention & Churn Intelligence System**
-
-An AI/ML decision system connecting **churn prediction, risk explanation, retention strategies and ROI analysis**.
-
-`Python` `React` `FastAPI` `XGBoost` `Scikit-Learn` `TreeSHAP` `NVIDIA Nemotron`
-
-**01 — PREDICT**  
-Identifies high-risk customers using behavioral and transactional data.
-
-**02 — EXPLAIN**  
-Uses XGBoost and TreeSHAP to identify the factors driving individual churn risk.
-
-**03 — DECIDE**  
-Evaluates retention offers using customer lifetime value, expected profit at risk and projected ROI.
-
-[VIEW CHURN REAPER →](https://github.com/gpranit16/churn-reaper)
-
----
-
-## 04 / TECHNICAL STACK
+## Projects on my workbench
 
 <div align="center">
 
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark&perline=4" alt="Languages">
-
-<br><br>
-
-### FRONTEND · BACKEND · DATA
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,nodejs,express,postgres,mongodb&theme=dark&perline=6" alt="Frontend Backend Data">
-
-<br><br>
-
-### INFRASTRUCTURE · TOOLS
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman&theme=dark&perline=5" alt="Infrastructure and Tools">
+<a href="https://github.com/gpranit16/tark-ai">
+<img src="./assets/project-tark.svg" width="780" alt="TARK AI — Agentic AI Workspace and Personal OS">
+</a>
 
 </div>
 
-### AI SYSTEMS
+**Retrieval & memory** — Hybrid retrieval, RAG / CRAG, embeddings, reranking and persistent memory.
 
-`LangChain` · `LangGraph` · `OpenAI SDK` · `RAG / CRAG` · `Embeddings` · `Vector Search`
+**Agent workflows** — Multi-model routing, research, coding, tool calling, project context and streaming responses.
 
-### BACKEND & DATA
+**Connected actions** — Google Calendar, Tasks, Reminders, Goals and GitHub MCP workflows.
 
-`FastAPI` · `Node.js` · `Express.js` · `PostgreSQL` · `MongoDB` · `pgvector` · `REST APIs`
+<details>
+<summary>Full stack behind TARK AI</summary>
 
----
+React · Python · FastAPI · PostgreSQL · pgvector · LangGraph · MCP · Docker
 
-## 05 / EXPERIENCE
+</details>
 
-### Full-Stack Development Intern
-**VeloxCodeAgency** · June 2026
+<br>
 
-Contributed across full-stack development workflows involving implementation, debugging, feature development and delivery.
+<div align="center">
 
-[VIEW CERTIFICATE →](https://drive.google.com/file/d/1MJuRGNHNQLjjpQ9AkhTeTl3RlBvZgKb6/view?usp=sharing)
+<a href="https://github.com/gpranit16/syncora">
+<img src="./assets/project-syncora.svg" width="780" alt="SYNCORA — AI-Powered Team Collaboration Platform">
+</a>
 
-### Full Stack Developer (Intern)
-**SuccessPath Classes** · January 2026 – February 2026
+</div>
 
-Contributed to full-stack development workflows across feature implementation, debugging and deployment.
+**Collaborate** — Channels, direct messages, Kanban task management and real-time communication.
 
-[VIEW CERTIFICATE →](https://drive.google.com/file/d/193ISjwIzy7bkkUmtbc-QTjghxW0ASUvi/view?usp=sharing)
+**Meet** — WebRTC audio/video calling with real-time signaling.
 
----
+**Follow through** — Turn transcripts and chat history into summaries, decisions, blockers and actionable tasks.
 
-## 06 / EDUCATION
+<details>
+<summary>Full stack behind SYNCORA</summary>
 
-### BMS Institute of Technology and Management
+React · TypeScript · Node.js · Express · MySQL · Socket.io · WebRTC · NVIDIA Nemotron
 
-**B.E. in Computer Science Engineering**  
-Bengaluru, India · **CGPA: 8.72** · 2024–2028
+</details>
 
----
+<br>
 
-## 07 / ACHIEVEMENTS
+<div align="center">
 
-<table>
-<tr>
+<a href="https://github.com/gpranit16/churn-reaper">
+<img src="./assets/project-churn.svg" width="780" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
+</a>
 
-<td width="50%" valign="top">
+</div>
 
-### BEST INNOVATION
+**Predict** — Identify high-risk customers using behavioral and transactional data.
 
-Agentic AI Sprint Workshop + Hackathon  
-GenAI Club · BMSIT&M
+**Explain** — Surface the factors behind individual churn risk using XGBoost and TreeSHAP.
 
-</td>
+**Decide** — Evaluate retention offers using customer lifetime value, expected profit at risk and projected ROI.
 
-<td width="50%" valign="top">
+<details>
+<summary>Full stack behind CHURN REAPER</summary>
 
-### 3RD PLACE
+Python · React · FastAPI · XGBoost · Scikit-Learn · TreeSHAP · NVIDIA Nemotron
 
-National-Level Sustainathon  
-**₹10,000 Prize**
+</details>
 
-</td>
+<br>
 
-</tr>
-</table>
+## My toolbox
 
----
+<div align="center">
 
-## 08 / CONNECT
+**LANGUAGES**
+
+<img src="./assets/skills-languages.svg" width="760" alt="C, C++, Python, JavaScript and TypeScript">
+
+<br><br>
+
+**FRONTEND · BACKEND · REAL-TIME**
+
+<img src="./assets/skills-web.svg" width="760" alt="React, FastAPI, Node.js, Express, Socket.io and WebRTC">
+
+<br><br>
+
+**AI · RETRIEVAL · MACHINE LEARNING**
+
+<img src="./assets/skills-ai.svg" width="760" alt="LangChain, LangGraph, OpenAI SDK, pgvector, XGBoost and Scikit-Learn">
+
+<br><br>
+
+**DATABASES · TOOLS · DELIVERY**
+
+<img src="./assets/skills-tools.svg" width="760" alt="PostgreSQL, MySQL, MongoDB, Docker, Git, Vercel and Postman">
+
+</div>
+
+<br>
+
+## Experience
+
+### Full-Stack Development Intern · VeloxCodeAgency
+**June 2026**
+
+Contributed to feature implementation, debugging and delivery across full-stack development workflows.
+
+<a href="https://drive.google.com/file/d/1MJuRGNHNQLjjpQ9AkhTeTl3RlBvZgKb6/view?usp=sharing"><strong>View certificate →</strong></a>
+
+<br>
+
+### Full Stack Developer Intern · SuccessPath Classes
+**January 2026 – February 2026**
+
+Worked on full-stack feature implementation, debugging and deployment.
+
+<a href="https://drive.google.com/file/d/193ISjwIzy7bkkUmtbc-QTjghxW0ASUvi/view?usp=sharing"><strong>View certificate →</strong></a>
+
+<br><br>
+
+## Learning & milestones
+
+**BMS Institute of Technology and Management**  
+B.E. in Computer Science Engineering · **2024–2028**  
+Bengaluru, India · **CGPA: 8.72**
+
+<br>
+
+<div align="center">
+
+<img src="./assets/achievements.svg" width="760" alt="Best Innovation at BMSIT&M, third place at National-Level Sustainathon with INR 10,000 prize, and LeetCode 100 Days Badge">
+
+</div>
+
+<br>
+
+## My contribution sketchbook
+
+<sub>Generated from GitHub data. Scheduled hourly; image caches can delay display. Streaks use UTC dates and the visible contribution year.</sub>
 
 <div align="center">
 
 <a href="https://github.com/gpranit16">
-<img src="https://img.shields.io/badge/GITHUB-GPRANIT16-141310?style=for-the-badge&logo=github&logoColor=F5EFE0" alt="GitHub">
-</a>
-
-<a href="https://linkedin.com/in/pranit-kumar-378342357">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-141310?style=for-the-badge&logo=linkedin&logoColor=F5EFE0" alt="LinkedIn">
-</a>
-
-<a href="mailto:guptapranit34@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-guptapranit34%40gmail.com-141310?style=for-the-badge&logo=gmail&logoColor=F5EFE0" alt="Email">
+<img src="./assets/activity.svg" width="820" alt="Pranit's contribution doodle">
 </a>
 
 <br><br>
 
-<sub>Bengaluru, India · Computer Science Engineering · AI Engineering</sub>
+<a href="https://github.com/gpranit16">
+<img src="./assets/stats.svg" width="48%" alt="Pranit's GitHub statistics">
+</a>
+<a href="https://github.com/gpranit16">
+<img src="./assets/streak.svg" width="48%" alt="Pranit's contribution streak">
+</a>
 
 <br><br>
 
-<strong>BUILD · SHIP · IMPROVE · REPEAT.</strong>
+<a href="https://github.com/gpranit16">
+<img src="./assets/graph.svg" width="820" alt="Pranit's activity graph over the last 47 days">
+</a>
+
+<br><br>
+
+<a href="https://github.com/gpranit16">
+<img src="./assets/milestones.svg" width="850" alt="Milestones based on Pranit's GitHub activity">
+</a>
 
 </div>
+
+<br>
+
+## Let's build something
+
+<div align="center">
+
+Interested in **AI engineering, full-stack products or a project we can build together**?
+
+<br>
+
+<a href="https://linkedin.com/in/pranit-kumar-378342357"><img src="./assets/linkedin.svg" height="75" alt="Let's connect on LinkedIn"></a>
+<a href="https://github.com/gpranit16"><img src="./assets/github.svg" height="75" alt="Find gpranit16 on GitHub"></a>
+<a href="mailto:guptapranit34@gmail.com"><img src="./assets/email.svg" height="75" alt="Email guptapranit34@gmail.com"></a>
+
+<br><br>
+
+**BUILD · SHIP · IMPROVE · REPEAT.**
+
+<sub>Code, curiosity and a soft spot for cats.</sub>
+
+</div>
+
