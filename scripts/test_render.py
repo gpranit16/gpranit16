@@ -16,12 +16,13 @@ class CardTests(unittest.TestCase):
         self.assertEqual(streaks([],dt.date(2026,12,7)),(0,0))
     def test_missing_calendar_date_breaks_streak(self):
         self.assertEqual(streaks([{'date':'2026-12-05','contributionCount':1},{'date':'2026-12-07','contributionCount':1}],dt.date(2026,12,7)),(1,1))
-    def test_star_pagination_excludes_forks(self):
-        def response(nodes,has_next):
-            return io.BytesIO(json.dumps({'data':{'user':{'repositories':{'totalCount':3,'nodes':nodes,'pageInfo':{'hasNextPage':has_next,'endCursor':'next'}}}}}).encode())
-        pages=[response([{'stargazerCount':3,'isFork':False},{'stargazerCount':100,'isFork':True}],True),response([{'stargazerCount':7,'isFork':False}],False)]
-        with patch('urllib.request.urlopen',side_effect=pages):
-            self.assertEqual(fetch('test','dummy')['stars'],10)
+    def test_fetch_does_not_request_stars_or_followers(self):
+        response=io.BytesIO(b'{"data":{"user":{"repositories":{"totalCount":54}}}}')
+        with patch('urllib.request.urlopen',return_value=response) as call:
+            self.assertEqual(fetch('test','dummy')['repositories']['totalCount'],54)
+            query=json.loads(call.call_args.args[0].data)['query']
+            self.assertNotIn('followers',query)
+            self.assertNotIn('stargazer',query)
     def test_graphql_errors_fail(self):
         response=io.BytesIO(b'{"errors":[{"message":"Access denied"}]}')
         with patch('urllib.request.urlopen',return_value=response),self.assertRaises(RuntimeError):

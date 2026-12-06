@@ -3,6 +3,7 @@ Glyph outlines derived from Patrick Hand (SIL OFL), bundled locally.
 """
 import argparse, datetime as dt, html, json, math, os, random, textwrap
 import urllib.request
+import re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
@@ -35,6 +36,26 @@ def card(title,body,h=300,w=900,bg='#254435',ink=INK):
 
 def save(name,svg):
     ASSETS.mkdir(exist_ok=True)
+    # CSS stays INSIDE the SVG image, never in the README. No scripts or CDN.
+    css = """<style>
+    @keyframes shimmer{0%,100%{opacity:.55}50%{opacity:1}}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+    @keyframes draw{0%{stroke-dashoffset:1;opacity:.3}35%,100%{stroke-dashoffset:0;opacity:1}}
+    @keyframes arrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+    .spark{animation:shimmer 4s ease-in-out infinite}
+    .inkline{stroke-dasharray:1;stroke-dashoffset:0;animation:draw 9s ease-in-out infinite}
+    .lettering{animation:arrive .9s ease-out both}
+    .button-arrow{animation:float 3s ease-in-out infinite}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>"""
+    svg=svg.replace('</title>','</title>'+css,1)
+    svg=re.sub(r'<g fill=', '<g class="lettering" fill=',svg)
+    # Only decorative star outlines pulse, never change the underlying metrics.
+    svg=svg.replace('stroke="#ffd16a" stroke-width="2"','class="spark" stroke="#ffd16a" stroke-width="2"')
+    if name=='graph.svg':
+        svg=svg.replace('stroke="#ffdc88" stroke-width="3"','class="inkline" pathLength="1" stroke="#ffdc88" stroke-width="3"')
+    if name in ('github.svg','linkedin.svg','email.svg'):
+        svg=svg.replace('class="lettering" fill="#283730" aria-label="-&gt;"','class="button-arrow" fill="#283730" aria-label="-&gt;"')
     (ASSETS/name).write_text(svg)
 
 def static():
@@ -76,24 +97,14 @@ def static():
     save('achievements.svg',card('Learning milestones',body,375))
 
 def fetch(username,token):
-    query='''query($login:String!,$cursor:String){user(login:$login){
-      login followers{totalCount} repositories(privacy:PUBLIC,ownerAffiliations:OWNER,first:100,after:$cursor){totalCount nodes{stargazerCount isFork} pageInfo{hasNextPage endCursor}}
-      contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}}
-    }}'''
-    cursor=None; stars=0; result=None
-    while True:
-        req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':query,'variables':{'login':username,'cursor':cursor}}).encode(),headers={'Authorization':'Bearer '+token,'User-Agent':'Pranit-Profile-Cards','Content-Type':'application/json'})
-        with urllib.request.urlopen(req,timeout=45) as response: payload=json.load(response)
-        if payload.get('errors'): raise RuntimeError('GitHub GraphQL: '+ '; '.join(e['message'] for e in payload['errors']))
-        user=payload['data']['user']
-        if not user: raise RuntimeError('GitHub user not found')
-        if result is None: result=user
-        repos=user['repositories']; stars+=sum(n['stargazerCount'] for n in repos['nodes'] if not n['isFork'])
-        if not repos['pageInfo']['hasNextPage']: break
-        cursor=repos['pageInfo']['endCursor']
-    result['stars']=stars
-    result['fetched_at']=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
-    return result
+    query='query($login:String!){user(login:$login){\n      login repositories(privacy:PUBLIC,ownerAffiliations:OWNER){totalCount}\n      contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions totalPullRequestReviewContributions contributionCalendar{totalContributions weeks{contributionDays{date contributionCount weekday}}}}\n    }}'
+    req=urllib.request.Request('https://api.github.com/graphql',data=json.dumps({'query':query,'variables':{'login':username}}).encode(),headers={'Authorization':'Bearer '+token,'User-Agent':'Pranit-Profile-Cards','Content-Type':'application/json'})
+    with urllib.request.urlopen(req,timeout=45) as response: payload=json.load(response)
+    if payload.get('errors'): raise RuntimeError('GitHub GraphQL: '+ '; '.join(e['message'] for e in payload['errors']))
+    user=payload['data']['user']
+    if not user: raise RuntimeError('GitHub user not found')
+    user['fetched_at']=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')
+    return user
 
 def streaks(days,today=None):
     today=today or dt.datetime.now(dt.timezone.utc).date()
@@ -121,7 +132,7 @@ def dynamic(data):
     days=sorted([d for w in weeks for d in w['contributionDays']],key=lambda d:d['date'])
     current,longest=streaks(days)
     stamp=text('Fetched '+data['fetched_at']+' / trailing year unless labelled',36,286,18,'#c6d7cb')
-    pairs=[('Contributions',cal['totalContributions']),('Commits',c['totalCommitContributions']),('Pull requests',c['totalPullRequestContributions']),('Issues',c['totalIssueContributions']),('Reviews',c['totalPullRequestReviewContributions']),('Stars / public owned repos',data['stars'])]
+    pairs=[('Contributions',cal['totalContributions']),('Commits',c['totalCommitContributions']),('Pull requests',c['totalPullRequestContributions']),('Issues',c['totalIssueContributions']),('Reviews',c['totalPullRequestReviewContributions']),('Public repositories',data['repositories']['totalCount'])]
     body=''
     for i,(label,value) in enumerate(pairs):
         x=38+(i%3)*285;y=120+(i//3)*92
@@ -145,7 +156,7 @@ def dynamic(data):
     body+=text(str(peak),18,105,18)+text(recent[0]['date'],45,263,20)+text(recent[-1]['date'],745,263,20)+text('Last 60 days',360,263,23)+stamp
     save('graph.svg',card('The little commits add up',body,310))
     body=''
-    for i,(label,n) in enumerate([('Stars',data['stars']),('Followers',data['followers']['totalCount']),('Public repos',data['repositories']['totalCount']),('PRs / year',c['totalPullRequestContributions']),('Best streak / year',longest)]):
+    for i,(label,n) in enumerate([('Commits / year',c['totalCommitContributions']),('PRs / year',c['totalPullRequestContributions']),('Reviews / year',c['totalPullRequestReviewContributions']),('Public repos',data['repositories']['totalCount']),('Best streak / year',longest)]):
         x=38+i*172
         body+=line([(x,100),(x+140,99),(x+138,176),(x+70,207),(x+2,177),(x,100)],'#e9e4cc',2)+star(x+70,123,11)+text(n,x+54,174,35,'#ffd16a')+text(label,x,241,21)
     save('milestones.svg',card('GitHub / little milestones',body+stamp,310))
