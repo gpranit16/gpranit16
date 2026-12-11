@@ -111,7 +111,7 @@ def fetch(username,token):
 def fetch_pr_totals(username, token):
     totals = {}
     for label, qualifiers in (('raised', ''), ('merged', ' is:merged')):
-        q = f'is:pr is:public author:{username}{qualifiers}'
+        q = f'is:pr author:{username}{qualifiers}'
         url = 'https://api.github.com/search/issues?q=' + urllib.parse.quote(q)
         req = urllib.request.Request(url, headers={
             'Authorization': 'Bearer ' + token,
@@ -151,7 +151,7 @@ def dynamic(data):
     days=sorted([d for w in weeks for d in w['contributionDays']],key=lambda d:d['date'])
     current,longest=streaks(days)
     stamp=text('Fetched '+data['fetched_at']+' / trailing year unless labelled',36,286,18,'#c6d7cb')
-    pairs=[('Contributions',cal['totalContributions']),('Commits',c['totalCommitContributions']),('Public PRs / all time',data.get('pull_request_totals',{}).get('raised','N/A')),('Issues',c['totalIssueContributions']),('Reviews',c['totalPullRequestReviewContributions']),('Public repositories',data['repositories']['totalCount'])]
+    pairs=[('Contributions',cal['totalContributions']),('Commits',c['totalCommitContributions']),('PRs / accessible',data.get('pull_request_totals',{}).get('raised','N/A')),('Issues',c['totalIssueContributions']),('Reviews',c['totalPullRequestReviewContributions']),('Public repositories',data['repositories']['totalCount'])]
     body=''
     for i,(label,value) in enumerate(pairs):
         x=38+(i%3)*285;y=120+(i//3)*92
@@ -175,7 +175,7 @@ def dynamic(data):
     body+=text(str(peak),18,105,18)+text(recent[0]['date'],45,263,20)+text(recent[-1]['date'],745,263,20)+text('Last 60 days',360,263,23)+stamp
     save('graph.svg',card('The little commits add up',body,310))
     body=''
-    for i,(label,n) in enumerate([('Commits / year',c['totalCommitContributions']),('Merged public PRs',data.get('pull_request_totals',{}).get('merged','N/A')),('Reviews / year',c['totalPullRequestReviewContributions']),('Public repos',data['repositories']['totalCount']),('Best streak / year',longest)]):
+    for i,(label,n) in enumerate([('Commits / year',c['totalCommitContributions']),('Merged PRs / accessible',data.get('pull_request_totals',{}).get('merged','N/A')),('Reviews / year',c['totalPullRequestReviewContributions']),('Public repos',data['repositories']['totalCount']),('Best streak / year',longest)]):
         x=38+i*172
         body+=line([(x,100),(x+140,99),(x+138,176),(x+70,207),(x+2,177),(x,100)],'#e9e4cc',2)+star(x+70,123,11)+text(n,x+54,174,35,'#ffd16a')+text(label,x,241,21)
     save('milestones.svg',card('GitHub / little milestones',body+stamp,310))
