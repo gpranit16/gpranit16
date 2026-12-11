@@ -34,7 +34,7 @@ jobs:
 
       - name: Generate cards from GitHub
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
           PROFILE_USERNAME: gpranit16
         run: python scripts/render.py --refresh
 
