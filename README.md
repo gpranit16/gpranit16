@@ -174,28 +174,28 @@ Bengaluru, India · **CGPA: 8.72**
 <div align="center">
 
 <a href="https://github.com/gpranit16">
-<img src="./assets/activity.svg" width="820" alt="Pranit's contribution doodle">
+<img src="./assets/activity.svg?v=2026121123" width="820" alt="Pranit's contribution doodle">
 </a>
 
 <br>
 
 <a href="https://github.com/gpranit16">
-<img src="./assets/stats.svg" width="48%" alt="Pranit's GitHub statistics">
+<img src="./assets/stats.svg?v=2026121123" width="48%" alt="Pranit's GitHub statistics">
 </a>
 <a href="https://github.com/gpranit16">
-<img src="./assets/streak.svg" width="48%" alt="Pranit's contribution streak">
-</a>
-
-<br>
-
-<a href="https://github.com/gpranit16">
-<img src="./assets/graph.svg" width="820" alt="Pranit's activity graph over the last 60 days">
+<img src="./assets/streak.svg?v=2026121123" width="48%" alt="Pranit's contribution streak">
 </a>
 
 <br>
 
 <a href="https://github.com/gpranit16">
-<img src="./assets/milestones.svg" width="850" alt="Milestones based on Pranit's GitHub activity">
+<img src="./assets/graph.svg?v=2026121123" width="820" alt="Pranit's activity graph over the last 60 days">
+</a>
+
+<br>
+
+<a href="https://github.com/gpranit16">
+<img src="./assets/milestones.svg?v=2026121123" width="850" alt="Milestones based on Pranit's GitHub activity">
 </a>
 
 </div>
