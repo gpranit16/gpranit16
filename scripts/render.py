@@ -187,7 +187,7 @@ def refresh_readme_cache():
     source = readme.read_text(encoding='utf-8')
     version = dt.datetime.now(dt.timezone.utc).strftime('%Y%m%d%H')
     for name in ('activity', 'stats', 'streak', 'graph', 'milestones'):
-        pattern = r'(src="\\./assets/' + name + r'\\.svg)(?:\\?v=[0-9]+)?(")'
+        pattern = r'(src="\./assets/' + name + r'\.svg)(?:\?v=[0-9]+)?(")'
         source = re.sub(pattern, lambda match: match.group(1) + '?v=' + version + match.group(2), source)
     if source != readme.read_text(encoding='utf-8'):
         readme.write_text(source, encoding='utf-8')
