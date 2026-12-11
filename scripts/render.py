@@ -190,5 +190,9 @@ def main():
         data=fetch(os.environ.get('PROFILE_USERNAME','gpranit16'),token)
     elif a.data: data=json.loads(a.data.read_text())
     elif not a.placeholder: p.error('Use --refresh, --data FILE or --placeholder')
-    static();dynamic(data)
+    # Preserve the existing hand-drawn static SVG designs during scheduled refreshes.
+    # Regenerate static art only when explicitly creating placeholder assets.
+    if a.placeholder:
+        static()
+    dynamic(data)
 if __name__=='__main__': main()
