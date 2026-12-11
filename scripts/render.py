@@ -180,6 +180,18 @@ def dynamic(data):
         body+=line([(x,100),(x+140,99),(x+138,176),(x+70,207),(x+2,177),(x,100)],'#e9e4cc',2)+star(x+70,123,11)+text(n,x+54,174,35,'#ffd16a')+text(label,x,241,21)
     save('milestones.svg',card('GitHub / little milestones',body+stamp,310))
 
+def refresh_readme_cache():
+    # GitHub's README image proxy can show cached cards after a successful run.
+    # Change only the five live-stat image URLs; never replace the SVG artwork.
+    readme = ROOT / 'README.md'
+    source = readme.read_text(encoding='utf-8')
+    version = dt.datetime.now(dt.timezone.utc).strftime('%Y%m%d%H')
+    for name in ('activity', 'stats', 'streak', 'graph', 'milestones'):
+        pattern = r'(src="\\./assets/' + name + r'\\.svg)(?:\\?v=[0-9]+)?(")'
+        source = re.sub(pattern, lambda match: match.group(1) + '?v=' + version + match.group(2), source)
+    if source != readme.read_text(encoding='utf-8'):
+        readme.write_text(source, encoding='utf-8')
+
 def main():
     p=argparse.ArgumentParser();p.add_argument('--refresh',action='store_true');p.add_argument('--placeholder',action='store_true');p.add_argument('--data',type=Path);a=p.parse_args()
     data=None
@@ -195,4 +207,6 @@ def main():
     if a.placeholder:
         static()
     dynamic(data)
+    if a.refresh:
+        refresh_readme_cache()
 if __name__=='__main__': main()
