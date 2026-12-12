@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner-animated.svg" width="100%" alt="Pranit Kumar — AI Engineer and Full-Stack Developer">
+<img src="./assets/profile-banner-cute.gif" width="100%" alt="Pranit Kumar — Computer Science Student">
 
 <br>
 
