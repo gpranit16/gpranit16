@@ -34,22 +34,24 @@ My work focuses on **agentic AI, RAG / CRAG, machine learning and full-stack dev
 
 <div align="center">
 
-<a href="https://github.com/gpranit16/tark-ai">
-<img src="./assets/project-tark.svg" width="780" alt="TARK AI — Agentic AI Workspace and Personal OS">
+<a href="https://github.com/gpranit16/tark_studio">
+<img src="./assets/project-tark-studio-notes.svg" width="780" alt="TARK Studio — Hybrid RAG and Sovereign Dual-Engine AI Workspace">
 </a>
 
 </div>
 
-**Retrieval & memory** — Hybrid retrieval, RAG / CRAG, embeddings, reranking and persistent memory.
+**Dual-engine AI** — Runtime switching between local Ollama GPU inference and cloud Groq/Gemini, with zero external data egress in Local Sovereign Mode.
 
-**Agent workflows** — Multi-model routing, research, coding, tool calling, project context and streaming responses.
+**Retrieval & web intelligence** — Hybrid pgvector and PostgreSQL full-text retrieval with RRF, INT8 ONNX reranking, scanned PDF OCR, grounded citations and intent-routed Tavily search.
 
-**Connected actions** — Google Calendar, Tasks, Reminders, Goals and GitHub MCP workflows.
+**Performance & reliability** — Entity-guarded Redis semantic caching and asynchronous LangGraph memory. Repository benchmarks report 94.29% factual accuracy (33/35 blind factual queries) and 35% lower CPU reranking latency (1,530.1 ms to 994.7 ms).
+
+[Live workspace](https://tark-studio.pages.dev/) · [Evaluation reports](https://github.com/gpranit16/tark_studio/tree/main/docs/reports)
 
 <details>
-<summary>Full stack behind TARK AI</summary>
+<summary>Full stack behind TARK Studio</summary>
 
-React · Python · FastAPI · PostgreSQL · pgvector · LangGraph · MCP · Docker
+React · TypeScript · Python · FastAPI · LangGraph · PostgreSQL · pgvector · Redis · ONNX Runtime · Ollama · Groq · Docker
 
 </details>
 
@@ -58,7 +60,7 @@ React · Python · FastAPI · PostgreSQL · pgvector · LangGraph · MCP · Dock
 <div align="center">
 
 <a href="https://github.com/gpranit16/syncora">
-<img src="./assets/project-syncora.svg" width="780" alt="SYNCORA — AI-Powered Team Collaboration Platform">
+<img src="./assets/project-syncora-notes.svg" width="780" alt="SYNCORA — AI-Powered Team Collaboration Platform">
 </a>
 
 </div>
@@ -81,7 +83,7 @@ React · TypeScript · Node.js · Express · MySQL · Socket.io · WebRTC · NVI
 <div align="center">
 
 <a href="https://github.com/gpranit16/churn-reaper">
-<img src="./assets/project-churn.svg" width="780" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
+<img src="./assets/project-churn-notes.svg" width="780" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
 </a>
 
 </div>
