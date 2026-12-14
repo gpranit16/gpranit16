@@ -35,7 +35,7 @@ My work focuses on **agentic AI, RAG / CRAG, machine learning and full-stack dev
 <div align="center">
 
 <a href="https://github.com/gpranit16/tark_studio">
-<img src="./assets/project-tark-studio-handdrawn.svg" width="100%" alt="TARK Studio — Hybrid RAG and Sovereign Dual-Engine AI Workspace">
+<img src="./assets/TARK%20Studio.png" width="100%" alt="TARK Studio — Hybrid RAG and Sovereign Dual-Engine AI Workspace">
 </a>
 
 </div>
@@ -107,7 +107,7 @@ Python · React · FastAPI · XGBoost · Scikit-Learn · TreeSHAP · NVIDIA Nemo
 
 <div align="center">
 
-<img src="./assets/toolbox-handdrawn.svg" width="100%" alt="Languages, web frameworks, AI and machine learning, databases and delivery tools">
+<img src="./assets/Skills.png" width="100%" alt="Languages, web frameworks, AI and machine learning, databases and delivery tools">
 
 </div>
 
