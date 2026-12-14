@@ -35,7 +35,7 @@ My work focuses on **agentic AI, RAG / CRAG, machine learning and full-stack dev
 <div align="center">
 
 <a href="https://github.com/gpranit16/tark_studio">
-<img src="./assets/project-tark-studio-sketchbook.svg" width="100%" alt="TARK Studio — Hybrid RAG and Sovereign Dual-Engine AI Workspace">
+<img src="./assets/project-tark-studio-handdrawn.svg" width="100%" alt="TARK Studio — Hybrid RAG and Sovereign Dual-Engine AI Workspace">
 </a>
 
 </div>
@@ -60,7 +60,7 @@ React · TypeScript · Python · FastAPI · LangGraph · PostgreSQL · pgvector 
 <div align="center">
 
 <a href="https://github.com/gpranit16/syncora">
-<img src="./assets/project-syncora-sketchbook.svg" width="100%" alt="SYNCORA — AI-Powered Team Collaboration Platform">
+<img src="./assets/project-syncora-handdrawn.svg" width="100%" alt="SYNCORA — AI-Powered Team Collaboration Platform">
 </a>
 
 </div>
@@ -83,7 +83,7 @@ React · TypeScript · Node.js · Express · MySQL · Socket.io · WebRTC · NVI
 <div align="center">
 
 <a href="https://github.com/gpranit16/churn-reaper">
-<img src="./assets/project-churn-sketchbook.svg" width="100%" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
+<img src="./assets/project-churn-handdrawn.svg" width="100%" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
 </a>
 
 </div>
@@ -107,7 +107,7 @@ Python · React · FastAPI · XGBoost · Scikit-Learn · TreeSHAP · NVIDIA Nemo
 
 <div align="center">
 
-<img src="./assets/toolbox-sketchbook.svg" width="100%" alt="Languages, web frameworks, AI and machine learning, databases and delivery tools">
+<img src="./assets/toolbox-handdrawn.svg" width="100%" alt="Languages, web frameworks, AI and machine learning, databases and delivery tools">
 
 </div>
 
