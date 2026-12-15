@@ -46,7 +46,7 @@ My work focuses on **agentic AI, RAG / CRAG, machine learning and full-stack dev
 
 **Performance & reliability** — Entity-guarded Redis semantic caching and asynchronous LangGraph memory. Repository benchmarks report 94.29% factual accuracy (33/35 blind factual queries) and 35% lower CPU reranking latency (1,530.1 ms to 994.7 ms).
 
-[Live workspace](https://tark-studio.pages.dev/) · [Evaluation reports](https://github.com/gpranit16/tark_studio/tree/main/docs/reports)
+**[Live Demo](https://tark-studio.pages.dev/)** · [Source Code](https://github.com/gpranit16/tark_studio) · [Evaluation reports](https://github.com/gpranit16/tark_studio/tree/main/docs/reports)
 
 <details>
 <summary>Full stack behind TARK Studio</summary>
@@ -71,6 +71,8 @@ React · TypeScript · Python · FastAPI · LangGraph · PostgreSQL · pgvector 
 
 **Follow through** — Turn transcripts and chat history into summaries, decisions, blockers and actionable tasks.
 
+**[Live Demo](https://syncora-rho.vercel.app/)** · [Source Code](https://github.com/gpranit16/syncora) · [Architecture](https://github.com/gpranit16/syncora#architecture)
+
 <details>
 <summary>Full stack behind SYNCORA</summary>
 
@@ -93,6 +95,8 @@ React · TypeScript · Node.js · Express · MySQL · Socket.io · WebRTC · NVI
 **Explain** — Surface the factors behind individual churn risk using XGBoost and TreeSHAP.
 
 **Decide** — Evaluate retention offers using customer lifetime value, expected profit at risk and projected ROI.
+
+**[Source Code](https://github.com/gpranit16/churn-reaper)** · [Documentation](https://github.com/gpranit16/churn-reaper#-1-project-overview)
 
 <details>
 <summary>Full stack behind CHURN REAPER</summary>
