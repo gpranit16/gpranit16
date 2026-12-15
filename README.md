@@ -60,7 +60,7 @@ React · TypeScript · Python · FastAPI · LangGraph · PostgreSQL · pgvector 
 <div align="center">
 
 <a href="https://github.com/gpranit16/syncora">
-<img src="./assets/project-syncora-handdrawn.svg" width="100%" alt="SYNCORA — AI-Powered Team Collaboration Platform">
+<img src="./assets/Syncora.png" width="100%" alt="SYNCORA — AI-Powered Team Collaboration Platform">
 </a>
 
 </div>
@@ -83,7 +83,7 @@ React · TypeScript · Node.js · Express · MySQL · Socket.io · WebRTC · NVI
 <div align="center">
 
 <a href="https://github.com/gpranit16/churn-reaper">
-<img src="./assets/project-churn-handdrawn.svg" width="100%" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
+<img src="./assets/Churn%20Reaper.png" width="100%" alt="CHURN REAPER — Customer Retention and Churn Intelligence">
 </a>
 
 </div>
